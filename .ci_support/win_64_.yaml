@@ -7,7 +7,7 @@ channel_sources:
 channel_targets:
 - conda-forge main
 clang_compiler:
-- clang
+- clang-cl
 clang_compiler_version:
 - '22'
 expat:
