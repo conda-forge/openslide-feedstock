@@ -9,7 +9,7 @@ source:
   sha256: df82f6b264f98d11eeb80d85bbb10c7935fcd69c7abae1d610ce49b9a0437faf
 
 build:
-  number: 0
+  number: 1
   run_exports:
     # good compatibility in 3.X
     # https://abi-laboratory.pro/index.php?view=timeline&l=openslide
