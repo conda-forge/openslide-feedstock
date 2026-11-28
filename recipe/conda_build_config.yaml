@@ -1,2 +1,2 @@
-c_compiler:  # [win]
-  - clang    # [win]
+clang_compiler:  # [win]
+  - clang        # [win]

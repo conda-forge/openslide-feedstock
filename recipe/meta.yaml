@@ -18,7 +18,8 @@ build:
 requirements:
   build:
     - meson
-    - {{ compiler('c') }}
+    - {{ compiler('c') }}  # [unix]
+    - {{ compiler('clang') }}  # [win]
     - {{ stdlib('c') }}
     - pkg-config
   host:
