@@ -1,5 +1,7 @@
 c_compiler:
 - clang
+c_compiler_version:
+- '2022'
 c_stdlib:
 - vs
 cairo:
@@ -23,7 +25,7 @@ libpng:
 libtiff:
 - '4.7'
 libxml2_devel:
-- '2.14'
+- '2.15'
 openjpeg:
 - '2'
 openslide:
@@ -35,4 +37,4 @@ target_platform:
 zlib:
 - '1'
 zstd:
-- '1.5'
+- '1.6'
